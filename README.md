@@ -23,6 +23,8 @@ A signed-in user can create or join a workspace, upload a document, wait for it 
 
 See [docs/requirements.md](docs/requirements.md), [docs/architecture.md](docs/architecture.md), [docs/data-model.md](docs/data-model.md), and [docs/api-contracts.md](docs/api-contracts.md).
 
+For interview preparation, see the [DocuMind AI interview guide](output/pdf/DocuMind_AI_Interview_Guide.pdf). It covers the implemented architecture, data and request flows, RAG, security, trade-offs, practice questions, and current limitations. Regenerate it with `python docs/generate_interview_guide.py` in an environment with the backend dependencies installed.
+
 ## Planned stack
 
 - **Frontend:** React, TypeScript, Vite, responsive CSS
